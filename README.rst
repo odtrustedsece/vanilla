@@ -143,7 +143,7 @@ Arguments
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
 | format            | f           | Denotes the format/extension of the image that you want to download.                                                          |
 |                   |             |                                                                                                                               |
-|                   |             | `Possible values: jpg, gif, png, bmp, svg, webp, ico`                                                                         |
+|                   |             | `Possible values: jpg, gif, png, bmp, svg, webp, ico, raw`                                                                    |
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
 | color             | co          | Denotes the color filter that you want to apply to the images.                                                                |
 |                   |             |                                                                                                                               |
@@ -266,6 +266,12 @@ Arguments
 |                   |             |                                                                                                                               |
 |                   |             | This argument does not take any value. Just add '--thumbnail' or '-th' in your query.                                         |
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
+| thumbnail_only    | tho         | Downloads only thumbnails without downloading actual size images                                                              |
+|                   |             |                                                                                                                               |
+|                   |             | Thumbnails are saved in their own sub-directories inside of the main directory.                                               |
+|                   |             |                                                                                                                               |
+|                   |             | This argument does not take any value. Just add '--thumbnail_only' or '-tho' in your query.                                   |
++-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
 | language          | la          | Defines the language filter. The search results are automatically returned in that language                                   |
 |                   |             |                                                                                                                               |
 |                   |             | `Possible Values: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, Danish, Dutch, English, Estonian. Finnish,      |
@@ -302,9 +308,13 @@ Arguments
 |                   |             |                                                                                                                               |
 |                   |             | This argument takes a string, name of the text file.                                                                          |
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
-| no_download       | nd          | Print the URLs of the images on the console without downloading them. These image URLs can be used for debugging purposes     |
+| no_download       | nd          | Print the URLs on the console without downloading images or thumbnails. These image URLs can be used for other purposes       |
 |                   |             |                                                                                                                               |
 |                   |             | This argument does not take any value. Just add '--no-download' or '-nd' in your query.                                       |
++-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
+| silent_mode       | sil         | Remains silent. Does not print notification messages on the terminal/command prompt.                                          |
+|                   |             |                                                                                                                               |
+|                   |             | This argument will override all the other print arguments (like print_urls, print_size, etc.)                                 |
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
 | help              | h           | show the help message regarding the usage of the above arguments                                                              |
 +-------------------+-------------+-------------------------------------------------------------------------------------------------------------------------------+
